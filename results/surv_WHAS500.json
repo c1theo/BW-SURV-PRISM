@@ -1,0 +1,431 @@
+{
+  "cohort": "WHAS500",
+  "raw_sha256": "f64040c91398875137822eca306a927208df6896808cd9764af7065722fa53d6",
+  "n_patients": 500,
+  "n_events": 215,
+  "event_rate": 0.43,
+  "n_features": 14,
+  "n_grid_points": 24,
+  "has_survivalpfn_v01": true,
+  "op16_shuffled_ctd": 0.51799,
+  "op16_shuffled_pass": true,
+  "op16_test_label_corruption_max_diff": 0.0,
+  "models": {
+    "CoxPH_Ridge": {
+      "ctd_mean": 0.774,
+      "ctd_std": 0.02475,
+      "harrell_mean": 0.77397,
+      "harrell_std": 0.02471,
+      "ibs_mean": 0.14866,
+      "ibs_std": 0.00902,
+      "ibll_nll_mean": 0.45824,
+      "ibll_nll_std": 0.01959,
+      "fold_ctd": [
+        0.77004,
+        0.78204,
+        0.7298,
+        0.80466,
+        0.78345
+      ],
+      "fold_ibs": [
+        0.14923,
+        0.14096,
+        0.16574,
+        0.14535,
+        0.14201
+      ]
+    },
+    "RSF_Surv": {
+      "ctd_mean": 0.78726,
+      "ctd_std": 0.02919,
+      "harrell_mean": 0.77292,
+      "harrell_std": 0.01931,
+      "ibs_mean": 0.15745,
+      "ibs_std": 0.00516,
+      "ibll_nll_mean": 0.48011,
+      "ibll_nll_std": 0.01324,
+      "fold_ctd": [
+        0.77396,
+        0.817,
+        0.74485,
+        0.82332,
+        0.7772
+      ],
+      "fold_ibs": [
+        0.16224,
+        0.14825,
+        0.15999,
+        0.16133,
+        0.15542
+      ]
+    },
+    "GBSA_Cox": {
+      "ctd_mean": 0.77341,
+      "ctd_std": 0.02414,
+      "harrell_mean": 0.7733,
+      "harrell_std": 0.02409,
+      "ibs_mean": 0.15425,
+      "ibs_std": 0.00606,
+      "ibll_nll_mean": 0.47596,
+      "ibll_nll_std": 0.01521,
+      "fold_ctd": [
+        0.75237,
+        0.79215,
+        0.73863,
+        0.80251,
+        0.78137
+      ],
+      "fold_ibs": [
+        0.15406,
+        0.14804,
+        0.16574,
+        0.15165,
+        0.15177
+      ]
+    },
+    "DeepSurv": {
+      "ctd_mean": 0.74531,
+      "ctd_std": 0.03937,
+      "harrell_mean": 0.74527,
+      "harrell_std": 0.03942,
+      "ibs_mean": 0.17742,
+      "ibs_std": 0.01958,
+      "ibll_nll_mean": 0.62134,
+      "ibll_nll_std": 0.1597,
+      "fold_ctd": [
+        0.76447,
+        0.78136,
+        0.68155,
+        0.78104,
+        0.71811
+      ],
+      "fold_ibs": [
+        0.16249,
+        0.16024,
+        0.20848,
+        0.16323,
+        0.19266
+      ]
+    },
+    "DeepHit": {
+      "ctd_mean": 0.74881,
+      "ctd_std": 0.04448,
+      "harrell_mean": 0.75398,
+      "harrell_std": 0.03938,
+      "ibs_mean": 0.16419,
+      "ibs_std": 0.01745,
+      "ibll_nll_mean": 0.50918,
+      "ibll_nll_std": 0.05726,
+      "fold_ctd": [
+        0.77298,
+        0.78513,
+        0.68597,
+        0.79491,
+        0.70507
+      ],
+      "fold_ibs": [
+        0.15359,
+        0.1464,
+        0.19626,
+        0.15691,
+        0.1678
+      ]
+    },
+    "CoxTime": {
+      "ctd_mean": 0.75806,
+      "ctd_std": 0.04333,
+      "harrell_mean": 0.75766,
+      "harrell_std": 0.04301,
+      "ibs_mean": 0.1597,
+      "ibs_std": 0.02261,
+      "ibll_nll_mean": 0.49886,
+      "ibll_nll_std": 0.0768,
+      "fold_ctd": [
+        0.78934,
+        0.79335,
+        0.6755,
+        0.75561,
+        0.7765
+      ],
+      "fold_ibs": [
+        0.14238,
+        0.13698,
+        0.20093,
+        0.16352,
+        0.15469
+      ]
+    },
+    "SplineCox_NPH": {
+      "ctd_mean": 0.76617,
+      "ctd_std": 0.0374,
+      "harrell_mean": 0.76827,
+      "harrell_std": 0.03132,
+      "ibs_mean": 0.15008,
+      "ibs_std": 0.01404,
+      "ibll_nll_mean": 0.46895,
+      "ibll_nll_std": 0.03816,
+      "fold_ctd": [
+        0.76186,
+        0.80226,
+        0.69676,
+        0.77642,
+        0.79353
+      ],
+      "fold_ibs": [
+        0.14614,
+        0.13787,
+        0.17745,
+        0.14666,
+        0.14228
+      ]
+    },
+    "CatBoost_AFT": {
+      "ctd_mean": 0.77982,
+      "ctd_std": 0.03049,
+      "harrell_mean": 0.77962,
+      "harrell_std": 0.03084,
+      "ibs_mean": 0.16174,
+      "ibs_std": 0.01293,
+      "ibll_nll_mean": 0.4976,
+      "ibll_nll_std": 0.03266,
+      "fold_ctd": [
+        0.7738,
+        0.79592,
+        0.72326,
+        0.80911,
+        0.79701
+      ],
+      "fold_ibs": [
+        0.15607,
+        0.16825,
+        0.18202,
+        0.14321,
+        0.15917
+      ]
+    },
+    "TabICL2_DH": {
+      "ctd_mean": 0.78797,
+      "ctd_std": 0.04849,
+      "harrell_mean": 0.78867,
+      "harrell_std": 0.03489,
+      "ibs_mean": 0.14385,
+      "ibs_std": 0.01175,
+      "ibll_nll_mean": 0.44144,
+      "ibll_nll_std": 0.03012,
+      "fold_ctd": [
+        0.78312,
+        0.8146,
+        0.69774,
+        0.83867,
+        0.8057
+      ],
+      "fold_ibs": [
+        0.14313,
+        0.12781,
+        0.16444,
+        0.14119,
+        0.14266
+      ]
+    },
+    "SurvivalPFN_v01": {
+      "ctd_mean": 0.68841,
+      "ctd_std": 0.0231,
+      "harrell_mean": 0.76927,
+      "harrell_std": 0.02926,
+      "ibs_mean": 0.15304,
+      "ibs_std": 0.00878,
+      "ibll_nll_mean": 0.47175,
+      "ibll_nll_std": 0.01935,
+      "fold_ctd": [
+        0.67615,
+        0.72361,
+        0.70101,
+        0.68626,
+        0.65502
+      ],
+      "fold_ibs": [
+        0.15858,
+        0.14287,
+        0.16708,
+        0.15064,
+        0.14606
+      ]
+    },
+    "Ablation_PH_Only": {
+      "ctd_mean": 0.7819,
+      "ctd_std": 0.03354,
+      "harrell_mean": 0.77557,
+      "harrell_std": 0.02885,
+      "ibs_mean": 0.14978,
+      "ibs_std": 0.00954,
+      "ibll_nll_mean": 0.45992,
+      "ibll_nll_std": 0.02209,
+      "fold_ctd": [
+        0.76676,
+        0.79815,
+        0.72359,
+        0.81737,
+        0.80361
+      ],
+      "fold_ibs": [
+        0.14719,
+        0.14021,
+        0.16771,
+        0.14997,
+        0.14383
+      ]
+    },
+    "Ablation_NoFoundation": {
+      "ctd_mean": 0.77836,
+      "ctd_std": 0.03886,
+      "harrell_mean": 0.77467,
+      "harrell_std": 0.03451,
+      "ibs_mean": 0.15033,
+      "ibs_std": 0.01128,
+      "ibll_nll_mean": 0.46219,
+      "ibll_nll_std": 0.02746,
+      "fold_ctd": [
+        0.76676,
+        0.80295,
+        0.7087,
+        0.82001,
+        0.79336
+      ],
+      "fold_ibs": [
+        0.14719,
+        0.1381,
+        0.17173,
+        0.14796,
+        0.14669
+      ]
+    },
+    "BW_SURV_PRISM_V2": {
+      "ctd_mean": 0.7823,
+      "ctd_std": 0.03849,
+      "harrell_mean": 0.77806,
+      "harrell_std": 0.03369,
+      "ibs_mean": 0.14856,
+      "ibs_std": 0.01126,
+      "ibll_nll_mean": 0.45722,
+      "ibll_nll_std": 0.02702,
+      "fold_ctd": [
+        0.77184,
+        0.8026,
+        0.71181,
+        0.81886,
+        0.8064
+      ],
+      "fold_ibs": [
+        0.14388,
+        0.13687,
+        0.16994,
+        0.14768,
+        0.14442
+      ]
+    }
+  },
+  "paired_vs_prism": {
+    "CoxPH_Ridge": {
+      "delta_ctd": 0.0083,
+      "delta_ibs_improvement": 0.0001,
+      "p_ibs_bootstrap_2000": 0.941
+    },
+    "RSF_Surv": {
+      "delta_ctd": -0.00496,
+      "delta_ibs_improvement": 0.00889,
+      "p_ibs_bootstrap_2000": 0.019
+    },
+    "GBSA_Cox": {
+      "delta_ctd": 0.00889,
+      "delta_ibs_improvement": 0.00569,
+      "p_ibs_bootstrap_2000": 0.14
+    },
+    "DeepSurv": {
+      "delta_ctd": 0.03699,
+      "delta_ibs_improvement": 0.02886,
+      "p_ibs_bootstrap_2000": 0.0
+    },
+    "DeepHit": {
+      "delta_ctd": 0.03349,
+      "delta_ibs_improvement": 0.01563,
+      "p_ibs_bootstrap_2000": 0.0
+    },
+    "CoxTime": {
+      "delta_ctd": 0.02424,
+      "delta_ibs_improvement": 0.01114,
+      "p_ibs_bootstrap_2000": 0.012
+    },
+    "Ablation_PH_Only": {
+      "delta_ctd": 0.0004,
+      "delta_ibs_improvement": 0.00122,
+      "p_ibs_bootstrap_2000": 0.469
+    },
+    "Ablation_NoFoundation": {
+      "delta_ctd": 0.00394,
+      "delta_ibs_improvement": 0.00177,
+      "p_ibs_bootstrap_2000": 0.137
+    }
+  },
+  "conformal_90pct_lpb": {
+    "target_cov": 0.9,
+    "raw_ipcw_cov_mean": 0.8239,
+    "conformal_ipcw_cov_mean": 0.9879,
+    "conformal_all_obs_cov_mean": 0.95,
+    "median_lpb_time_mean": 0.0,
+    "folds": [
+      {
+        "target_cov": 0.9,
+        "raw_ipcw_cov": 0.8793,
+        "conformal_ipcw_cov": 0.9651,
+        "conformal_all_obs_cov": 0.87,
+        "median_lpb_ratio": 0.0,
+        "median_lpb_time": 0.0
+      },
+      {
+        "target_cov": 0.9,
+        "raw_ipcw_cov": 0.9107,
+        "conformal_ipcw_cov": 0.9745,
+        "conformal_all_obs_cov": 0.93,
+        "median_lpb_ratio": 0.0,
+        "median_lpb_time": 0.0
+      },
+      {
+        "target_cov": 0.9,
+        "raw_ipcw_cov": 0.8201,
+        "conformal_ipcw_cov": 1.0,
+        "conformal_all_obs_cov": 0.99,
+        "median_lpb_ratio": 0.0,
+        "median_lpb_time": 0.0
+      },
+      {
+        "target_cov": 0.9,
+        "raw_ipcw_cov": 0.797,
+        "conformal_ipcw_cov": 1.0,
+        "conformal_all_obs_cov": 0.96,
+        "median_lpb_ratio": 0.0,
+        "median_lpb_time": 0.0
+      },
+      {
+        "target_cov": 0.9,
+        "raw_ipcw_cov": 0.7123,
+        "conformal_ipcw_cov": 1.0,
+        "conformal_all_obs_cov": 1.0,
+        "median_lpb_ratio": 0.0,
+        "median_lpb_time": 0.0
+      }
+    ]
+  },
+  "mean_nested_stack_weights": {
+    "CatBoost_AFT": 0.0728,
+    "CoxPH_Ridge": 0.1582,
+    "CoxTime": 0.0558,
+    "DeepHit": 0.0722,
+    "DeepSurv": 0.0001,
+    "GBSA_Cox": 0.0467,
+    "RSF_Surv": 0.1285,
+    "SplineCox_NPH": 0.058,
+    "SurvivalPFN_v01": 0.1564,
+    "TabICL2_DH": 0.2514
+  },
+  "elapsed_sec": 588.0
+}
