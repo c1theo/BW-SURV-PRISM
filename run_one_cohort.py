@@ -85,7 +85,7 @@ DEVICE = pick_device(min_free_gb=2.2)
 MLP_DEVICE = "cpu"  # Tiny 64-unit MLPs (7-14 features) are faster & zero-VRAM-contention on 6 CPU threads!
 torch.set_num_threads(6)
 
-BASE_DIR = r"C:\Users\theoj\Desktop\GiroDev\competitions-cleanroom\clinical-survival-prism"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 RES_DIR = os.path.join(BASE_DIR, "results")
 os.makedirs(RES_DIR, exist_ok=True)

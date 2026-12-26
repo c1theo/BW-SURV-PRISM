@@ -6,7 +6,7 @@ import time
 import numpy as np
 from scipy.stats import wilcoxon
 
-BASE_DIR = r"C:\Users\theoj\Desktop\GiroDev\competitions-cleanroom\clinical-survival-prism"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RES_DIR = os.path.join(BASE_DIR, "results")
 COHORTS = ["WHAS500", "METABRIC", "GBSG", "FLCHAIN", "SUPPORT"]
 MODELS = [

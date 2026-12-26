@@ -11,7 +11,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-BASE_DIR = r"C:\Users\theoj\Desktop\GiroDev\competitions-cleanroom\clinical-survival-prism"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RES_DIR = os.path.join(BASE_DIR, "results")
 SUMMARY_PATH = os.path.join(RES_DIR, "clinical_survival_prism_summary.json")
 DASHBOARD_PATH = os.path.join(RES_DIR, "clinical_survival_prism_dashboard.png")
